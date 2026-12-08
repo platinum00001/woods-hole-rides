@@ -12,3 +12,4 @@ tests/out/
 graphics/*.jpg
 *.zip
 .env*
+!.env.example
