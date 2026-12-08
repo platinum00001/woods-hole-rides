@@ -1,0 +1,14 @@
+node_modules
+.next
+.vercel
+.env*.local
+.env
+*.tsbuildinfo
+next-env.d.ts
+DEMO-LOGIN.txt
+screenshot*.png
+source/
+tests/out/
+graphics/*.jpg
+*.zip
+.env*
