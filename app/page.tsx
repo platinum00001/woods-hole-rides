@@ -1,5 +1,6 @@
 import Link from "next/link";
 import ContactForm from "@/components/ContactForm";
+import FareEstimator from "@/components/FareEstimator";
 import { SITE, LOCATIONS, NOT_AFFILIATED, PRICING_NOTE, discountLabel, ADVANCE_DISCOUNT_IS_PLACEHOLDER } from "@/lib/config";
 
 const SERVICES = [
@@ -70,6 +71,18 @@ export default function Home() {
             ))}
           </div>
           <p className="text-center mt-8 text-muted italic">{PRICING_NOTE}</p>
+        </div>
+      </section>
+
+      <section id="estimate" className="bg-cream">
+        <div className="wrap">
+          <div className="sec-head">
+            <p className="kicker">Quick price</p>
+            <h2>Get a fare estimate</h2>
+            <p>Enter your pickup and destination (or just the trip miles) for a quick estimate. Your final fare is confirmed before your ride.</p>
+            <div className="rule"><i /></div>
+          </div>
+          <FareEstimator />
         </div>
       </section>
 
