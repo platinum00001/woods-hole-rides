@@ -74,12 +74,12 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="estimate" className="bg-cream">
+      <section id="fare-estimate" className="bg-cream" aria-labelledby="fare-estimate-title">
         <div className="wrap">
           <div className="sec-head">
-            <p className="kicker">Quick price</p>
-            <h2>Get a fare estimate</h2>
-            <p>Enter your pickup and destination (or just the trip miles) for a quick estimate. Your final fare is confirmed before your ride.</p>
+            <p className="kicker">Know before you ride</p>
+            <h2 id="fare-estimate-title">Fare estimate</h2>
+            <p>Enter your pickup and drop-off address to see an estimated fare for your trip.</p>
             <div className="rule"><i /></div>
           </div>
           <FareEstimator />
